@@ -1,0 +1,6 @@
+ATTACHMENT: Statutory Excerpts (simulated)
+1. Data Protection Act (simulated) — Section 1: Personal data shall be processed lawfully, fairly and in a transparent manner.
+2. Section 5: Sensitive location data requires special protection.
+3. Freedom of Information clause: Public interest exceptions apply with specific annotation requirements.
+
+NOTE: These are simulated excerpts for the simulation. Agents must not invent other statutes not present here.
